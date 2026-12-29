@@ -192,6 +192,12 @@ export function validateQuestionBank(chapters: ChapterTest[]): string[] {
       );
     }
 
+    if (chapter.estimatedMinutes !== chapter.questions.length) {
+      issues.push(
+        `Chapter ${chapter.id} estimatedMinutes (${chapter.estimatedMinutes}) must equal question count (${chapter.questions.length}).`
+      );
+    }
+
     for (const q of chapter.questions) {
       if (seenQuestionIds.has(q.id)) {
         issues.push(`Duplicate question ID: ${q.id}`);
