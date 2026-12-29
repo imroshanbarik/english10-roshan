@@ -1,0 +1,6 @@
+{
+  "name": "Class 10 English Chapter Tests",
+  "description": "Full chapter-wise MCQ test platform for Class 10 English (AHSC Exam), created and taught by Roshan Barik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
